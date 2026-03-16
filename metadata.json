@@ -1,0 +1,5 @@
+{
+  "name": "GLB Model Viewer & Morph Editor",
+  "description": "A professional 3D model viewer using Three.js with morph target adjustment and draggable split-pane layout.",
+  "requestFramePermissions": []
+}
